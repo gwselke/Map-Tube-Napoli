@@ -1,0 +1,211 @@
+;Naples Metropolitan and Funicular Network
+:Linea 1:#F3D237
+Piscinola-Scampia
+Chiaiano
+Frullone
+Colli Aminei
+Policlinico
+Rione Alto
+Montedonzelli
+Medaglie d'Oro
+Vanvitelli:walk;Cimarosa:walk;Morghen:walk;Piazza Fuga
+Quattro Giornate
+Salvator Rosa
+Materdei
+Museo:walk;Piazza Cavour
+Dante
+Toledo
+Municipio
+Università
+Duomo
+Piazza Garibaldi:walk;Garibaldi - Umberto I
+:Linea 2:#0161AD
+Pozzuoli Solfatara
+Bagnoli - Agnano Terme
+Cavalleggeri d'Aosta
+Campi Flegrei:walk;Edenlandia
+Piazza Leopardi
+Mergellina (A):walk;Mergellina (B)
+Piazza Amedeo:walk;Parco Margherita
+Montesanto
+Piazza Cavour:walk;Museo
+Piazza Garibaldi:walk;Garibaldi - Umberto I
+Via Gianturco=San Giovanni-Barra
+Casalnuovo
+Acerra
+Cancello
+Maddaloni
+Caserta
+!San Giovanni-Barra=Via Gianturco
+Pietrarsa - San Giorgio a Cremano
+Portici - Ercolano
+Torre del Greco (A)
+Santa Maria la Bruna
+Torre Annunziata Città
+Torre Annunziata Centrale=Rovigliano
+Pompei
+Scafati
+Angri
+Pagani
+Nocera Inferiore
+Nocera Superiore
+Cava dei Tirreni
+Vietri sul Mare - Amalfi
+Duoma - Via Vernieri
+Salerno
+!Rovigliano=Torre Annunziata Centrale
+Castellammare di Stabia (A)
+:Linea 6:#90C4E7
+Municipio
+Chiaia
+San Pasquale
+Arco Mirelli
+Mergellina (B):walk;Mergellina (A)
+Lala
+Augusto
+Mostra
+:Arcobaleno:#48A400
+Piscinola-Scampia
+Mugnano
+Giugliano
+Aversa Ippodromo
+Aversa Centro
+:Circumflegrea:#A498C6
+Montesanto
+Piave
+Soccavo
+Traiano
+La Trencia
+Pianura
+Pisani
+Quarto Centro
+Quarto
+:Cumana:#8DD1AC
+Montesanto
+Corso Vittorio Emanuele (D)
+Fuorigrotta
+Mostra
+Edenlandia:walk;Campi Flegrei
+Agnano
+Bagnoli
+Terme
+Gerolomini
+Cappuccini
+Pozzuoli (B)
+Cantieri
+Arco Felice
+Lucrino
+Baia
+Fusaro
+:Circumvesuviana:#F7B497
+Porta Nolana:walk;Garibaldi - Circumvesuviana
+Piazza Garibaldi:walk;Garibaldi - Umberto I
+Via Gianturco
+San Giovanni a Teduccio
+Barra
+Santa Maria del Pozzo
+San Giorgio - Cavalli di Bronzo
+Portici Bellavista
+Portici Via Libertà
+Ercolano Scavi
+Ercolano - Miglio d'Oro
+Torre del Greco (B)
+Via Sant' Antonio
+Via del Monte
+Via dei Monaci
+Villa delle Ginestre
+Leopardi
+Via Viuli
+Trecase
+Torre Annunziata Oplonti
+Pompei Scavi - Villa Misteri
+Moregine
+Ponte Persica
+Pioppaino
+Via Nocera
+Castellammare di Stabia (B)
+Pozzano
+Scrajo
+Vico Equense
+Seiano
+Meta
+Piano
+San Agnello
+Sorrento
+:Funicolare Montesanto:#F79323
+Morghen:walk;Vanvitelli:walk;Cimarosa:walk;Piazza Fuga
+Corso Vittorio Emanuele (A)
+Montesanto
+:Funicolare Centrale:#F79323
+Piazza Fuga:walk;Vanvitelli:walk;Morghen:walk;Cimarosa
+Petraio
+Corso Vittorio Emanuele (B)
+Augusteo
+:Funicolare Mergellina:#F79323
+Mergellina (C)
+San Antonio
+San Gioacchino
+Parco Angelina
+Manzoni
+:Funicolare Chiaia:#F79323
+Parco Margherita:walk;Piazza Amedeo
+Corso Vittorio Emanuele (C)
+Palazzolo
+Cimarosa:walk;Vanvitelli:walk;Morghen:walk;Piazza Fuga
+:Tram 1:#50B848
+Poggioreale
+Nuova Poggioreale - Caramanico
+Nuova Poggioreale
+Nuova Poggioreale - Biscardi
+Nuova Poggioreale - Malta
+Piazza Nazionale
+Garibaldi - Principe Umberto
+Garibaldi - Umberto I:walk;Piazza Garibaldi
+Garibaldi - Circumvesuviana:walk;Porta Nolana
+Marina - Mercato
+Marina - Duomo
+Marina - Orefici
+Marina - Porta di Massa
+Colombo - De Gasperi
+Colombo - Porto
+:Tram 2:#0066B3
+Poggioreale
+Nuova Poggioreale - Caramanico
+Nuova Poggioreale
+Nuova Poggioreale - Biscardi
+Nuova Poggioreale - Malta
+Piazza Nazionale
+Garibaldi - Principe Umberto
+Garibaldi - Umberto I
+Garibaldi - Circumvesuviana:walk;Porta Nolana
+Vespucci - Garibaldi
+Vespucci - Ospedale Loreto Mare
+Vespucci
+Volta
+Volta - Brin
+Volta - San Erasmo
+Reggia di Portici - Gianturco
+Reggia di Portici - Ingr. Autostrada - Aciief Scuola Formazione
+Ponte dei Granili - Sottopasso
+Ponte dei Francesi
+San Giovanno a Teduccio - Sperone
+San Giovanno a Teduccio - Deposito A.N.M.
+:Tram 4:#ED1C24
+Colombo - Porto
+Colombo - De Gasperi
+Marina - Orefici
+Marina - Duomo
+Marina - Torre Aragonese
+Vespucci - Garibaldi
+Vespucci - Ospedale Loreto Mare
+Vespucci
+Volta
+Volta - Lucci
+Volta - Brin
+Volta - San Erasmo
+Reggia di Portici - Gianturco
+Reggia di Portici - Ingr. Autostrada - Aciief Scuola Formazione
+Ponte dei Granili - Sottopasso
+Ponte dei Francesi
+San Giovanno a Teduccio - Sperone
+San Giovanno a Teduccio - Deposito A.N.M.
